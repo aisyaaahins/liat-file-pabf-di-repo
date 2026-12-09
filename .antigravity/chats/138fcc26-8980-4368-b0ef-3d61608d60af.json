@@ -4,5 +4,18 @@
   "createdAt": "2026-12-09T04:27:42.186Z",
   "filename": "138fcc26-8980-4368-b0ef-3d61608d60af.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "e14b4272-a881-4e97-8fe4-b9f83e65157d",
+      "role": "user",
+      "content": "liat file pabf di repo",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-09T04:28:07.125Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
